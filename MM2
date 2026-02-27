@@ -1,0 +1,10 @@
+-- do not spam this only run it once and wait for it to load
+-- if it takes too long check ur conslose for errors if there aren't any then try again
+-- PC/Table mode only
+
+local response = request({
+	Url = "https://raw.githubusercontent.com/Zyn-ic/MM2-AutoFarm/refs/heads/main/FullAuto/Source.lua",
+	Method = "GET",
+})
+
+loadstring(response.Body)()
